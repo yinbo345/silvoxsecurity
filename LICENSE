@@ -1,0 +1,204 @@
+SilvoxSecurity Non-Commercial License
+Version 1.0, November 2026
+
+Copyright (c) 2026 赵君烨 (SilvoxSecurity Project). All rights reserved.
+
+This software and associated documentation files (the "Software") are protected
+by copyright law and international treaties. Unauthorized reproduction,
+redistribution, or commercial use of the Software, or any portion of it, may
+result in severe civil and criminal penalties, and will be prosecuted to the
+maximum extent possible under law.
+
+================================================================================
+                              TERMS AND CONDITIONS
+================================================================================
+
+1. DEFINITIONS
+   -----------
+   1.1 "Software" means the source code, compiled binaries, models, rule sets,
+       detection signatures, documentation, and any other files distributed in
+       this repository.
+
+   1.2 "Author" means 赵君烨 (SilvoxSecurity Project), the copyright holder.
+
+   1.3 "Non-Commercial Use" means use for personal, educational, research,
+       or internal evaluation purposes only, without any direct or indirect
+       commercial benefit, revenue, or business advantage.
+
+   1.4 "Redistribution" means any act of re-publishing, re-uploading, mirroring,
+       hosting, forwarding, or otherwise making the Software (or any part of it)
+       available to any third party, whether modified or unmodified, in whole
+       or in part.
+
+2. GRANT OF RIGHTS
+   ----------------
+   Subject to the restrictions in Sections 3 and 4, the Author grants you a
+   limited, non-exclusive, non-transferable, revocable license to:
+
+   2.1 Use the Software for Non-Commercial Use only.
+
+   2.2 Study and analyze the Software for educational or research purposes.
+
+   2.3 Modify the Software for your own personal, Non-Commercial Use.
+
+   2.4 Produce the Software's outputs (e.g., detection reports, scan results)
+       for personal, Non-Commercial Use.
+
+3. RESTRICTIONS
+   -------------
+   You are expressly prohibited from:
+
+   3.1 COMMERCIAL USE
+       Using the Software, or any derivative of it, for any commercial purpose
+       whatsoever, including but not limited to:
+       - Selling, renting, leasing, or licensing the Software or derivative works;
+       - Using the Software in any product, service, or offering that generates
+         revenue, directly or indirectly;
+       - Providing paid security, consulting, or managed services that rely on
+         the Software;
+       - Bundling the Software with any commercial offering.
+       Commercial use requires a separate commercial license agreement signed by
+       the Author.
+
+   3.2 REDISTRIBUTION WITHOUT CONSENT
+       Redistributing the Software, or any derivative or modified version of it,
+       in any form or through any channel (including but not limited to other
+       repositories, forums, file-sharing platforms, cloud storage, or websites),
+       WITHOUT the Author's explicit prior written consent.
+       Permission to redistribute is granted on a case-by-case basis and may be
+       requested by contacting the Author. Any authorized redistribution MUST:
+       - Include a complete copy of this license;
+       - Retain all copyright and license notices;
+       - Not be for commercial purposes.
+
+   3.3 DERIVATIVE PUBLICATION
+       Publishing, releasing, or distributing any modified version, derivative
+       work, or work that incorporates any portion of the Software, without the
+       Author's explicit prior written consent.
+
+   3.4 REMOVAL OF NOTICES
+       Removing, altering, or obscuring any copyright notice, license text,
+       attribution, or branding associated with the Software.
+
+   3.5 SUBLICENSING
+       Sublicensing, granting, or transferring any of the rights granted under
+       this license to any third party.
+
+   3.6 LICENSE-BYPASS AND TAMPERING
+       Circumventing, disabling, or tampering with the Software's integrity
+       checks, signature verification, self-protection, or update mechanisms,
+       or using the Software to interfere with the operation of other security
+       products.
+
+   3.7 MALICIOUS USE
+       Using the Software or any portion of it to create, develop, or support
+       malware, viruses, ransomware, trojans, or any other malicious software
+       or attack tooling.
+
+   3.8 TRADEMARK USE
+       Using the names, logos, or trademarks "SilvoxSecurity", "Silvox Security",
+       "银狐防护", "SilverFox Guard", or any confusingly similar marks, except as
+       expressly permitted by the Author.
+
+4. THIRD-PARTY COMPONENTS
+   ----------------------
+   4.1 Portions of the Software are derived from third-party work distributed
+       under the MIT License. Those portions remain governed by the MIT License,
+       and the corresponding copyright and permission notices are retained.
+       Nothing in this license restricts rights granted to you by the MIT
+       License for those portions.
+
+   4.2 Third-party detection models, signature sets, or datasets that are not
+       part of this repository are not licensed to you by this license. Any
+       separately distributed data package carries its own terms.
+
+5. REQUESTING PERMISSION
+   ---------------------
+   Requests for redistribution, derivative publication, commercial use, or any
+   other use not expressly permitted by this license must be submitted in
+   writing to the Author before such use begins. The Author reserves the right
+   to grant, condition, or deny any request at its sole discretion.
+
+6. TERMINATION
+   ------------
+   6.1 This license automatically terminates, without notice, if you fail to
+       comply with any of its terms and conditions.
+
+   6.2 Upon termination, you must immediately cease all use of the Software
+       and destroy all copies, including modified copies, in your possession
+       or control.
+
+   6.3 Termination does not relieve you of any liability for breaches that
+       occurred prior to termination.
+
+7. DISCLAIMER OF WARRANTY
+   ----------------------
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. THE ENTIRE RISK AS TO
+   THE QUALITY AND PERFORMANCE OF THE SOFTWARE IS WITH YOU.
+
+8. LIMITATION OF LIABILITY
+   -----------------------
+   IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+9. GOVERNING LAW
+   -------------
+   This license shall be governed by and construed in accordance with the laws
+   of the jurisdiction where the Author resides, without regard to its conflict
+   of law provisions.
+
+================================================================================
+
+By using, copying, modifying, or distributing the Software, you acknowledge
+that you have read and understood this license agreement and agree to be bound
+by its terms.
+
+For licensing inquiries or permission requests, contact: tianlu345@163.com
+
+================================================================================
+                    END OF SILVOXSECURITY NON-COMMERCIAL LICENSE
+================================================================================
+
+----------------------------------------------------------------------
+中文说明（非正式翻译，仅供参考；如与英文条款冲突，以英文为准）
+----------------------------------------------------------------------
+SilvoxSecurity 非商业许可证 v1.0（2026 年 11 月）
+版权所有 (c) 2026 赵君烨（SilvoxSecurity 项目）。保留所有权利。
+
+本软件受著作权法和国际条约保护。未经授权的复制、再分发或商业使用可能
+导致民事和刑事处罚，并将依法追究到底。
+
+许可范围（仅限非商业）：
+1. 仅允许用于个人学习、教育、研究或内部评估等非商业用途；
+2. 允许出于学习研究目的阅读、分析源码；
+3. 允许为个人非商业用途修改代码；
+4. 扫描/检测结果可用于个人非商业用途。
+
+明确禁止：
+1. 商业使用：任何直接或间接盈利的使用、销售、租赁、打包进商业产品或提供
+   收费服务（商业使用须与作者另签商业许可协议）；
+2. 未经作者书面同意进行再分发：不得将本软件（含修改版）上传、托管、镜像、
+   转发到任何其他仓库、论坛、网盘或网站。授权为逐案审批，须事先联系作者；
+3. 未经作者书面同意发布修改版或衍生作品；
+4. 删除或遮蔽版权与许可声明；
+5. 向第三方再授权；
+6. 绕过/破坏本软件的完整性校验、签名验证、自我保护或更新机制，或利用本软件
+   干扰其他安全软件运行；
+7. 利用本软件代码制作恶意软件或攻击工具；
+8. 未经授权使用 "SilvoxSecurity / Silvox Security / 银狐防护 / SilverFox Guard"
+   商标。
+
+第三方组件：本软件部分代码源自以 MIT 许可发布的第三方作品，该部分继续适用
+MIT 许可并保留其版权与许可声明；本协议不影响 MIT 就这些部分授予你的权利。
+另行分发的模型/特征数据包不属于本仓库，适用其各自的条款。
+
+终止：违反任何条款即自动终止许可，须立即停止使用并销毁所有副本。
+无担保与责任限制：软件按"现状"提供，作者不承担任何明示或默示担保及任何
+损害赔偿责任。
+准据法：作者所在地法律。
+
+需要再分发、商业使用或其他授权：请先书面联系作者。
